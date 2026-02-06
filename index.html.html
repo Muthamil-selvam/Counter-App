@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project1</title>
+    <style>
+        body{
+            color: white;
+            text-align: center;
+        }
+        #header{
+            display:flex;
+            flex-direction:column;
+            height: 500px;
+            width: 300px;
+            border-radius: 40px;
+            border: 3px solid white;
+            margin-top: 60px;
+            margin-left: 590px;
+            background-color: black;
+        }
+        #ms{
+            font-size:40px;
+            font-weight: 700;
+        }
+        .ms1{
+            height:70px;
+            width: 180px;
+            border: 2px solid black;
+            border-radius: 40px;
+            background-color: blueviolet;
+            font-size: 30px;
+            color: white;
+            margin-top: 40px;  
+        }
+        .ms2{
+            height:70px;
+            width: 180px;
+            border: 2px solid black;
+            border-radius: 40px;
+            background-color: blueviolet;
+            font-size: 30px;
+            color: white;
+            margin-top: 40px;  
+        }
+        .ms3{
+             height:60px;
+            width: 130px;
+            border: 2px solid black;
+            border-radius: 40px;
+            background-color:red;
+            font-size: 20px;
+            color: white;
+            margin-top: 40px; 
+        }
+    </style>
+</head>
+<body>
+    <div id="header">
+    <h1>Cookies heater</h1>
+    <div id="ms">0</div>
+     <div id="box">
+    <button class="ms1" onClick="increment()">+</button>
+    <button class="ms3" onClick="Restart()">Restart</button>
+    <button class="ms2" onClick="decrement()">-</button>
+    </div>
+    </div>
+     <script>
+          let count=0
+        const ms=document.getElementById("ms");
+
+     function increment(){
+         count++;
+         ms.innerText=count;
+     }
+
+     function decrement(){
+         if (count--){
+             count;
+             ms.innerText=count;
+         }
+     }
+     function Restart(){
+            ms.innerText=0 ;
+        }
+    
+    </script>
+</body>
+</html>
